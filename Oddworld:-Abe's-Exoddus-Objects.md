@@ -70,6 +70,7 @@ todo: add in depth descriptions for object properties
 - Shrykull
 </details>
 
+`Mudokon Amount For Shrykull` - How many mudokons to rescue to obtain the shrykull power.  
 `Create Portal Switch ID` -  [see common Switch ID knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
 `Delete Portal Switch ID` -  [see common Switch ID knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
 ***
@@ -263,6 +264,9 @@ This object has no properties.
 ### Dove
 ***
 ### BirdPortalExit
+To link the exit with the `BirdPortal` simply set the `BirdPortal` properties Level/Path/Camera Destination to the camera that contains a `BirdPortalExit`.  
+`Exit Direction` - In which direction abe exits the portal.  
+`Scale` - [see common Scale knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
 ***
 ### DoorFlame
 ***
