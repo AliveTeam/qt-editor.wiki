@@ -12,3 +12,6 @@ These Actions decide what will happen with a certain Switch ID. Levers and other
 
 ### Scale 
 The scale of the object e.g "Half" is the background and "Full" is the foreground.  
+
+### Disabled Resources
+It is recommended to set this value to 0 otherwise some resources of the object won't get loaded and some animations may not work.
