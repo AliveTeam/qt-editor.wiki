@@ -152,6 +152,36 @@ todo: add in depth descriptions for object properties
 ### LiftPoint
 ***
 ### PullRingRope
+`Switch ID` - [see common Switch ID knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
+`Action` - [see common Action knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#action)  
+`Rope Length` - The length of the rope.  
+`Scale` - [see common Scale knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+<details>
+<summary><code>On Sound</code> - What sound to play when turning the Switch ID on.</summary>
+
+- None
+- Well Exit
+- Ring Unknown Trigger
+- Door Effect
+</details>
+
+<details>
+<summary><code>Off Sound</code> - What sound to play when turning the Switch ID off.</summary>
+
+- None
+- Well Exit
+- Ring Unknown Trigger
+- Door Effect
+</details>
+
+<details>
+<summary><code>Sound Direction</code> - From which direction you can hear the on/off sound.</summary>
+
+- Left And Right
+- Left
+- Right
+</details>
+
 ***
 ### MultiSwitchController
 ***
@@ -223,6 +253,10 @@ This object has no properties.
 ### SlapLock
 ***
 ### Slurg
+`Time Until Turning Around` - How long to wait in frames until the Slurg turns around.  
+`Start Direction` - In which direction the Slurg should face when getting spawned.  
+`Scale` - [see common Scale knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+`Switch ID (increment by 1 on death)` - ... 
 ***
 ### DoorBlocker
 ***
@@ -264,28 +298,66 @@ This object has no properties.
 ### GlukkonSwitch
 ***
 ### GasCountDown
+`Start Timer Switch ID` - [see common Switch ID knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
+`Gas Countdown Time` - The gas countdown time in frames.  
+`Stop Timer Switch ID` -  [see common Switch ID knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
 ***
 ### FallingItem
+`Start Switch ID` - [see common Switch ID knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
+`Scale` - [see common Scale knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+`Fall Interval` - How many frames to wait before the next falling item starts falling.  
+`Max Falling Items` - How many falling items can fall before it stops. Set to 0 for unlimited falling items.  
+`Stop Switch ID` - [see common Switch ID knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
 ***
 ### BoneBag
 ***
 ### SecurityClaw
 ***
 ### FootSwitch
+`Switch ID` - [see common Switch ID knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
+`Scale` - [see common Scale knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+`Action` - [see common Action knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#action)  
+<details>
+<summary><code>Triggered By</code> - By whom the FootSwitch can be triggered.</summary>
+
+- Abe
+- Anyone
+</details>
+
 ***
 ### SlogHut
+`Scale` - [see common Scale knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+`Switch ID` - [see common Switch ID knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
+`Zzz Interval` - How long to wait in frames until the next snooze particle gets created.  
 ***
 ### SlogSpawner
+`Scale` - [see common Scale knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+`Max Slogs` - How many Slogs can be spawned before the spawner stops.  
+`Max Slogs At A Time` - How many Slogs can be spawned at a time.  
+`Start Direction` - In which direction the Slog should face when getting spawned.  
+`Slog Spawn Interval` - How many frames to wait before the next Slog gets spawned.  
+`Spawner Switch ID` - The Switch ID that activates the spawner. [see common Switch ID knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
+`Listen To Sligs` - Whether the Slogs will listen to sligs or not.  
+`Chase Delay` - How long to wait in frames before the Slog starts chasing Abe.  
 ***
 ### MainMenuController
+This object has no properties.
 ***
 ### Null_63
+This object has no properties.
 ***
 ### Scrab
 ***
 ### ScrabSpawner
 ***
 ### SlurgSpawner
+`Time Until Turning Around` - How long to wait in frames until the Slurg turns around.  
+`Start Direction` - In which direction the Slurg should face when getting spawned.  
+`Scale` - [see common Scale knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+`Switch ID (increment by 1 on death)` - ...  
+`Spawn Interval` - How long to wait until the next Slurg gets spawned.  
+`Max Slurgs` - How many Slurgs can be spawned before the spawner stops.  
+`Spawner Switch ID` - The Switch ID that activates the spawner. [see common Switch ID knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
 ***
 ### Paramite
 ***
