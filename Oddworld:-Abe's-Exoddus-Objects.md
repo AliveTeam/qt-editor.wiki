@@ -127,6 +127,11 @@ todo: add in depth descriptions for object properties
 `Delete` - Deletes the SlamDoor once it has been opened.  
 ***
 ### HandStone
+`Scale` - [see common Scale knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+`Camera ID 1` - First camera to show when using the HandStone.  
+`Camera ID 2` - Second camera to show when using the HandStone. Set to 0 to ignore this camera.  
+`Camera ID 3` - Third camera to show when using the HandStone. Set to 0 to ignore this camera.  
+`Trigger Switch ID` - Enables this Switch ID when the HandStone gets used.  
 ***
 ### LaughingGas
 `Is Laughing Gas` - If set to `Yes` mudokons will be affected by the LaughingGas otherwise they won't.  
@@ -286,6 +291,9 @@ When a Scrab walks to the right it can't walk past this object.
 ### CreditsController
 ***
 ### MovieHandstone
+`Scale` - [see common Scale knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+`Movie Number` - The movie that should be played when using the MovieHandstone.  
+`Trigger Switch ID` - Enables this Switch ID when the HandStone gets used.  
 ***
 ### MovingBomb
 ***
@@ -394,8 +402,20 @@ This object has no properties.
 `Spawner Switch ID` - The Switch ID that activates the spawner. [see common Switch ID knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
 ***
 ### Paramite
+`Scale` - [see common Scale knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+`Entrance Type` - 
+`Alone - Chase Delay` - How long to wait until a single Paramite starts chasing in frames.  
+`Surprise Web Delay` - How long to wait until the Paramite comes down after triggering the Switch ID in frames.  
+`Meat Eating Time` - How long the Paramite takes to eat the meat in frames.  
+`Group - Chase Delay` - How long to wait until multiple Paramites start chasing in frames.  
+`Disabled Resources` - [see common Disabled Resources knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#disabled-resources)  
+`Surprise Web Switch ID` - [see common Switch ID knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
+`Hiss Before Attacking` - Whether the Paramite should his before attacking.  
+`Delete When Out Of Sight` - Whether to delete the Paramite when it's out of sight/offscreen.  
+`Attack Fleeches` - Whether the Paramite attacks fleeches.  
 ***
 ### ParamiteWebLine
+`Scale` - [see common Scale knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
 ***
 ### MeatSack
 ***
