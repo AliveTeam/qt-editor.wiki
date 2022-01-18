@@ -278,8 +278,10 @@ To link the exit with the `BirdPortal` simply set the `BirdPortal` properties Le
 `Start Direction` - In which direction the Greeter faces when has been encountered for the first time.  
 ***
 ### ScrabLeftBound
+When a Scrab walks to the left it can't walk past this object.
 ***
 ### ScrabRightBound
+When a Scrab walks to the right it can't walk past this object.
 ***
 ### CreditsController
 ***
@@ -351,8 +353,36 @@ This object has no properties.
 This object has no properties.
 ***
 ### Scrab
+`Scale` - [see common Scale knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+`Attack Delay` - How long the Scrab will wait before chasing Abe in frames. This won't prevent the Scrab from killing Abe if he's too close.  
+`Patrol Type Run Or Walk Chance (6 Max)` - This decides whether the Scrab should run or walk based on RNG.  
+`Left Min Delay` - Minimum value of how long the Scrab will wait after hitting the left wall/bounds in frames.  
+`Left Max Delay` - Maximum value of how long the Scrab will wait after hitting the left wall/bounds in frames.  
+`Right Min Delay` - Minimum value of how long the Scrab will wait after hitting the right wall/bounds in frames.  
+`Right Max Delay` - Maximum value of how long the Scrab will wait after hitting the right wall/bounds in frames.  
+`Pause After Chase Delay` - How long the scrab should stand still and do nothing after the chase in frames.  
+`Disabled Resources` - [see common Disabled Resources knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#disabled-resources)  
+`Roar Randomly` - Whether the Scrab should roar randomly when patrolling the area.  
+`Persistant` - todo: check me  
+`Possessed Max Whirl Attack Duration` - How long a possessed Scrab can do the whirl attack before it stops in frames.  
+`Kill Enemy` - todo: check me  
 ***
 ### ScrabSpawner
+`Scale` - [see common Scale knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+`Attack Delay` - How long the Scrab will wait before chasing Abe in frames. This won't prevent the Scrab from killing Abe if he's too close.  
+`Patrol Type Run Or Walk Chance (6 Max)` - This decides whether the Scrab should run or walk based on RNG.  
+`Left Min Delay` - Minimum value of how long the Scrab will wait after hitting the left wall/bounds in frames.  
+`Left Max Delay` - Maximum value of how long the Scrab will wait after hitting the left wall/bounds in frames.  
+`Right Min Delay` - Minimum value of how long the Scrab will wait after hitting the right wall/bounds in frames.  
+`Right Max Delay` - Maximum value of how long the Scrab will wait after hitting the right wall/bounds in frames.  
+`Pause After Chase Delay` - How long the scrab should stand still and do nothing after the chase in frames.  
+`Disabled Resources` - [see common Disabled Resources knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#disabled-resources)  
+`Roar Randomly` - Whether the Scrab should roar randomly when patrolling the area.  
+`Persistant` - todo: check me  
+`Possessed Max Whirl Attack Duration` - How long a possessed Scrab can do the whirl attack before it stops in frames.  
+`Kill Enemy` - todo: check me  
+`Spawner Switch ID` - The Switch ID that activates the spawner. [see common Switch ID knowledge](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
+`Start Direction` - In which direction the Scrab should face when getting spawned.  
 ***
 ### SlurgSpawner
 `Time Until Turning Around` - How long to wait in frames until the Slurg turns around.  
