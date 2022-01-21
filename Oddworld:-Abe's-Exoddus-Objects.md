@@ -1,7 +1,5 @@
 todo: add in depth descriptions for object properties 
 
-### Collision
-***
 ### Hoist
 ***
 ### Switch
