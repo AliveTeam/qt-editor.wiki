@@ -31,6 +31,20 @@ todo: add in depth descriptions for object properties
 `Delete Portal Switch ID` - [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
 ***
 ### Mudokon
+`Scale` - [see Scale](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+`State` - Includes the Mudokon jobs/states e.g chisle, angry worker, health ring giver etc.  
+`Start Direction` - In which direction the Mudokon should face when loading for the first time.  
+`Voice Pitch` - The voice pitch of the Mudokon.  
+`Rescue Switch ID` - Enable this Switch ID when the Mudokon gets rescued. [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
+`Disabled Resources` - [see Disabled Resources](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#disabled-resources)  
+`Reset Position On Screen Change` - 
+`Emotion` - The emotion of the Mudokon such as, normal, sad, angry etc.  
+`Blind` - Whether the Mudokon is blind.  
+`Angry Switch ID` - When this Switch ID gets enabled the Mudokon turns angry. [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
+`Work After Turning Wheel` - Whether the Mudokon gets back to work after turning the wheel.  
+`Gets Depressed` - Whether the Mudokon can get depressed.  
+`Ring Pulse Interval` - How long to wait before doing Abe's ring pulse again in frames.  
+`Give Ring Without Password` - Whether the Mudokon gives the ring without a password.  
 ***
 ### ElectricWall
 `Scale` - [see Scale](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
@@ -143,6 +157,8 @@ todo: add in depth descriptions for object properties
 ### MultiSwitchController
 ***
 ### SecurityOrb
+`Scale` - [see Scale](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+`Disabled Resources` - [see Disabled Resources](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#disabled-resources)  
 ***
 ### InvisibleZone
 Enemies won't see abe if he's within the zone. This object has no properties.   
@@ -254,16 +270,45 @@ When a Scrab walks to the right it can't walk past this object.
 ### SecurityDoor
 ***
 ### CrawlingSlig
+`Scale` - [see Scale](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+`Start Direction` - In which direction the CrawlingSlig should face when loading for the first time.  
+`State` - Whether the CrawlingSlig is sleeping or awake.  
+`Crawl Direction` - In which direction the CrawlingSlig will crawl after waking up.  
+`Panic Switch ID` - Wakes up the sleeping CrawlingSlig. [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
+`Respawn On Death` - Whether the CrawlingSlig respawns at their initial position after dying.  
 ***
 ### SligGetPants
 ***
 ### SligGetWings
 ***
 ### CrawlingSligButton
+`Scale` - [see Scale](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+`Switch ID` - [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
+`Action` - [see Action](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#action)  
+`On Sound` - What sound to play when turning the Switch ID on.  
+`Off Sound` - What sound to play when turning the Switch ID off.  
 ***
 ### Glukkon
+`Scale` - [see Scale](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+`Start Direction` - In which direction the Glukkon should face when loading for the first time.  
+`Behavior` - Whether the Glukkon checks for walls or completely ignores them.  
+`Scream Help Delay` - How long to wait until the Glukkon screams for help when alarmed in frames.   
+`Help Switch ID` - What Switch ID to enable when the Glukkon screams for help. [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)   
+`To Calm Delay` - How long to wait until the alarmed Glukkon calms down and no longer screams help in frames.  
+`Spawn Switch ID` - The Switch ID that spawns the Glukkon [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
+`Spawn Type` - This controls the Glukkon spawn effect and the facing direction.  
+`Spawn Delay` - How long to wait after the spawn Switch ID has been enabled in frames.  
+`Glukkon Type` -  The glukkon type e.g aslik, phleg etc.  
+`Death Switch ID` - What Switch ID to enable when the Glukkon dies. [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)   
+`Play Movie Switch ID` - Play a movie when the Switch ID is enabled. [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)   
+`Movie To Play (fmv ID)` - What movie to play when a story Glukkon activates the security fone.  
 ***
 ### GlukkonSwitch
+`Scale` - [see Scale](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+`OK Switch ID` - What Switch ID to enable when the password is correct. [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
+`Fail Switch ID` - What Switch ID to enable when the password is incorrect. [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
+`X Position` - The X Position of the GlukkonSwitch.  
+`Y Position` - The Y Position of the GlukkonSwitch.  
 ***
 ### GasCountDown
 `Start Timer Switch ID` - [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
@@ -280,6 +325,10 @@ When a Scrab walks to the right it can't walk past this object.
 ### BoneBag
 ***
 ### SecurityClaw
+It is not recommended to place this object since it will just crash the game in AE.  
+`Scale` - [see Scale](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+`Disabled Resources` - [see Disabled Resources](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#disabled-resources)  
+`Unknown` - todo
 ***
 ### FootSwitch
 `Switch ID` - [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
