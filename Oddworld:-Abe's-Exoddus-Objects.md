@@ -215,14 +215,40 @@ This object has no properties.
 ### TimerTrigger
 ***
 ### MotionDetector
+`Scale` - [see Scale](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+`Device X` - The xpos from the flare device that casts the "shadow".  
+`Device Y` - The ypos from the flare device that casts the "shadow".  
+`Speed` - Speed of the MotionDetector in 256 value steps.  
+`Initial Move Direction` - In which direction the MotionDetector moves when entering the screen.  
+`Draw Flare` - Whether to draw the device flare sprite.  
+`Disable Switch ID` - The Switch ID to disable the MotionDetector. [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
+`Alarm Switch ID` - The Switch ID of the alarm that will be triggered when touching the MotionDetector. [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
+`Alarm Duration` - How long the alarm will last until it stops in frames.  
 ***
 ### MineCar
+`Scale` - [see Scale](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+`Max Damage (Unused?)` - todo  
 ***
 ### ExplosionSet
+`Start Enabled` - Whether the explosions should happen when entering the screen.    
+`Switch ID` - The Switch ID that enables the explosions.  
+`Big Rocks` - Whether the falling rocks are big or small.  
+`Start Delay` - How long to wait before the first explosion happens in frames.  
+`Start Direction` - From which direction the explosions start.  
+`Explosion Interval` - How long to wait after each explosion in frames.  
+`Grid Spacing` - todo  
+`Increasing Grid Spacing` - By how many grids the explosions should travel after each explosion.  
+`Scale` - [see Scale](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
 ***
 ### ColourfulMeter
+`Switch ID` - The Switch ID that fills 1 bar per activation.  
+`Number Of Meter Bars` - How many bars are required to fill the entire ColourfulMeter.  
+`Mines Alarm Countdown (Seconds)` - The alarm countdown in seconds.  
+`Start Filled` - Whether the ColourfulMeter is already filled.  
 ***
 ### Alarm
+`Switch ID` - The Switch ID that enables the Alarm. [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
+`Duration` - How long the Alarm lasts until it stops in frames.  
 ***
 ### DemoSpawnPoint
 ***
