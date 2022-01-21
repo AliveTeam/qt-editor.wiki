@@ -1,3 +1,9 @@
+### Collision
+`ID` - The ID of the current Collision.  
+`Type` - The Collision type e.g left wall, right wall, ceiling etc.  
+`Next` - Set to -1 if you don't want to connect multiple Collisions otherwise set `Next` to another Collision `ID` to connect the Collisions.  
+`Previous` - Set to -1 if you don't want to connect multiple Collisions otherwise set `Previous` to another Collision `ID` to connect the Collisions.  
+`Length` - todo  
 ### Switch ID 
 The values 0 and 1 are ID's that cannot be toggled. If the value is set to 0 the object will always be in the "disabled" state and if set to 1 it will always be "enabled". ID's above 1 can be used for toggling object states on/off.  
 **Switch ID values should not exceed 256.**  
