@@ -1,6 +1,15 @@
 todo: add in depth descriptions for object properties 
 
 ### Hoist
+`Hoist Type`  
+- `Next Floor` - Allows Abe to hang and climb the Hoist.  
+- `Next Edge` - Instant Hoist once abe grabs onto it.  
+- `Next Screen` - Hoist to another screen (another Hoist at the next screen is required).  
+
+`Grab Direction` - From which direction the Hoist can be grabbed. e.g `Left` means Abe has to come from the left side to grab onto it.    
+`Switch ID (Unused)` - todo  
+`Scale` - [see Scale](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+
 ***
 ### Switch
 `Action` - [see Action](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#action)  
@@ -76,18 +85,47 @@ todo: add in depth descriptions for object properties
 ### EnemyStopper
 ***
 ### Teleporter
+`Teleporter Switch ID` - [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
+`Other Teleporter Switch ID` - [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
+`Camera` - Camera of the target Teleporter.  
+`Path` - Path of the target Teleporter.  
+`Level` - Level of the target Teleporter.  
+`Start Teleporter Switch ID` - The Switch ID that starts the Teleporter. [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
+`Scale` - [see Scale](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+`Camera Swap Effect` - What Camera Swap Effect to show when teleporting to a different camera.  
+`Movie Number` - todo  
+`Electric X` - todo  
+`Electric Y` - todo  
 ***
 ### UXB
+`Pattern Length (Max 4)` - todo  
+`Pattern` - Red/Green tick pattern. 1 for green, 2 for red. Example: 1221 which would be green, red, red, green.  
+`Scale` - [see Scale](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+`Start State` - Whether the UXB should start on or off.  
+`Disabled Resources` - [see Disabled Resources](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#disabled-resources)  
 ***
 ### LCDScreen
+`Message 1` -  
+`Random Message Min ID` -  
+`Random Message Max ID` -  
+`Message 2 ID` -  
+`Toggle Message Switch ID` -  
 ***
 ### Edge
+`Grab Direction` - todo  
+`Can Grab` - Whether the Edge can be grabbed.  
+`Scale` - [see Scale](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
 ***
 ### StatusLight
 ***
 ### ShadowZone
 ***
 ### WorkWheel
+`Scale` - [see Scale](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+`Switch ID` - What Switch ID to enable. [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
+`Activation Time` - How long you have to turn the wheel to activate the Switch ID in frames.  
+`Off Time` - How long to wait before disabling the wheel Switch ID again in frames. `Turn Off When Stopped` has to be set to `Yes` in order for this to work.  
+`Turn Off When Stopped` - Whether the Switch ID turns off again.  
 ***
 ### MusicTrigger
 `Music Type` - Decides what music should be played when triggered.  
@@ -211,8 +249,19 @@ This object has no properties.
 `Move Direction` - In which direction the Lift should move.  
 ***
 ### RockSack
+`Rock Fall Direction` - In which direction the Rock will be *thrown* when Abe touches the sack.  
+`X Velocity` - X Velocity for `Rock Fall Direction` when the Rock gets *thrown*.  
+`Y Velocity` - Y Velocity for `Rock Fall Direction` when the Rock gets *thrown*.  
+`Scale` - [see Scale](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+`Rock Amount` - How many Rocks Abe gets when picking up the Rock. 
 ***
 ### TimerTrigger
+`Source Switch ID` - The Switch ID that enables the TimerTrigger. [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
+`Trigger Interval` - How long to wait until all switches get triggered again in frames.  
+`Other Switch ID 1` - Toggle Switch ID 1 after every interval. [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
+`Other Switch ID 2` - Toggle Switch ID 2 after every interval. [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
+`Other Switch ID 3` - Toggle Switch ID 3 after every interval. [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
+`Other Switch ID 4` - Toggle Switch ID 4 after every interval. [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
 ***
 ### MotionDetector
 `Scale` - [see Scale](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
@@ -251,8 +300,18 @@ This object has no properties.
 `Duration` - How long the Alarm lasts until it stops in frames.  
 ***
 ### DemoSpawnPoint
+todo  
 ***
 ### SlapLock
+todo  
+`Scale` -  
+`Target Tomb ID 1` -  
+`Target Tomb ID 2` -  
+`Persistant` -  
+`Has Ghost` -  
+`Give Invisibility Power-up` -  
+`Invisibility Power-up ID` -  
+`Toggle Switch ID` -  
 ***
 ### Slurg
 `Time Until Turning Around` - How long to wait in frames until the Slurg turns around.  
@@ -292,6 +351,14 @@ When a Scrab walks to the right it can't walk past this object.
 `Trigger Switch ID` - Enables this Switch ID when the HandStone gets used. [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
 ***
 ### MovingBomb
+`Speed` - The speed of the Moving Bomb when it's moving.  
+`Start Moving Switch ID` - [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
+`Triggered By Alarm` - Makes the bomb move if an alarm is triggered.   
+`Scale` - [see Scale](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+`Max Rise` - todo  
+`Disabled Resources` - [see Disabled Resources](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#disabled-resources)  
+`Start Speed` - The start speed of the MovingBomb.  
+`Persist Offscreen` - Whether the MovingBomb should persist offscreen.  
 ***
 ### SecurityDoor
 ***
@@ -349,6 +416,11 @@ When a Scrab walks to the right it can't walk past this object.
 `Stop Switch ID` - [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
 ***
 ### BoneBag
+`Bone Fall Direction` - In which direction the Bone will be *thrown* when Abe touches the bag.  
+`X Velocity` - X Velocity for `Bone Fall Direction` when the Bone gets *thrown*.  
+`Y Velocity` - Y Velocity for `Bone Fall Direction` when the Bone gets *thrown*.  
+`Scale` - [see Scale](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+`Bone Amount` - How many bones Abe gets when picking up the Bone.  
 ***
 ### SecurityClaw
 It is not recommended to place this object since it will just crash the game in AE.  
@@ -419,7 +491,7 @@ This object has no properties.
 `Time Until Turning Around` - How long to wait in frames until the Slurg turns around.  
 `Start Direction` - In which direction the Slurg should face when getting spawned.  
 `Scale` - [see Scale](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
-`Switch ID (increment by 1 on death)` - ...  
+`Switch ID (increment by 1 on death)` - todo  
 `Spawn Interval` - How long to wait until the next Slurg gets spawned.  
 `Max Slurgs` - How many Slurgs can be spawned before the spawner stops.  
 `Spawner Switch ID` - The Switch ID that activates the spawner. [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
@@ -441,6 +513,11 @@ This object has no properties.
 `Scale` - [see Scale](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
 ***
 ### MeatSack
+`Meat Fall Direction` - In which direction the Meat will be *thrown* when Abe touches the bag.  
+`X Velocity` - X Velocity for `Meat Fall Direction` when the Meat gets *thrown*.  
+`Y Velocity` - Y Velocity for `Meat Fall Direction` when the Meat gets *thrown*.  
+`Scale` - [see Scale](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#scale)  
+`Amount Of Meat` - How many Meat Abe gets when picking up the Meat. 
 ***
 ### TorturedMudokon
 `Kill Switch ID` - Kills the mudokon. [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)   
