@@ -1,1 +1,3 @@
 Welcome to the qt-editor wiki!
+
+If you want to get started on editing levels it is recommended to check [the common object knowledge section](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge) and the objects documentation for [Oddworld: Abe's Exoddus](https://github.com/AliveTeam/qt-editor/wiki/Oddworld:-Abe's-Exoddus-Objects) or [Oddworld: Abe's Oddysee](https://github.com/AliveTeam/qt-editor/wiki/Oddworld:-Abe's-Oddysee-Objects)
