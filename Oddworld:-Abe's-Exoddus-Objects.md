@@ -46,7 +46,7 @@ todo: add in depth descriptions for object properties
 `Voice Pitch` - The voice pitch of the Mudokon.  
 `Rescue Switch ID` - Enable this Switch ID when the Mudokon gets rescued. [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
 `Disabled Resources` - [see Disabled Resources](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#disabled-resources)  
-`Reset Position On Screen Change` - 
+`Persist & Reset Offscreen` - The Mudokon will persist offscreen and reset their position everytime you change the screen if this is enabled.  
 `Emotion` - The emotion of the Mudokon such as, normal, sad, angry etc.  
 `Blind` - Whether the Mudokon is blind.  
 `Angry Switch ID` - When this Switch ID gets enabled the Mudokon turns angry. [see Switch ID](https://github.com/AliveTeam/qt-editor/wiki/Common-Object-Knowledge#switch-id)  
